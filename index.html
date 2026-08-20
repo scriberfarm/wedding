@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#5b2f2e">
+  <meta name="description" content="Wedding invitation and RSVP for Adeiye & David — 19 September 2026.">
+  <title>Adeiye & David | Wedding Invitation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bg-animation" id="bgAnimation" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="mini-logo" href="#home">A <span>&</span> D</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav id="siteNav" aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#details">Details</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#rsvp">RSVP</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero full-bleed">
+      <div class="hero-photo" aria-hidden="true"></div>
+      <div class="hero-shade" aria-hidden="true"></div>
+      <div class="hero-content reveal visible">
+        <p class="eyebrow light">Together with their families</p>
+        <div class="script-header">Save the Date</div>
+        <h1>Adeiye <span class="ampersand">&</span> David</h1>
+        <p class="hero-copy">Joyfully invite you to share in the celebration of their love and the beginning of their forever.</p>
+        <div class="date-badge">Saturday · 19 September · 2026</div>
+        <div class="hero-actions">
+          <a href="#rsvp" class="btn btn-gold">Confirm Attendance</a>
+          <a href="#details" class="btn btn-outline">View Wedding Details</a>
+        </div>
+        <a class="scroll-cue" href="#details" aria-label="Scroll to wedding details">⌄</a>
+      </div>
+    </section>
+
+    <section id="details" class="section reveal">
+      <p class="eyebrow">The celebration</p>
+      <h2 class="section-title">Wedding Day Details</h2>
+      <div class="ornament"><span>♥</span></div>
+      <p class="section-intro">We would be delighted to celebrate this beautiful day with you in Birmingham.</p>
+
+      <div class="details-grid">
+        <article class="event-card">
+          <div class="card-icon">♡</div>
+          <p class="card-kicker">First</p>
+          <h3>The Ceremony</h3>
+          <p class="event-time">2:00 PM</p>
+          <div class="fine-line"></div>
+          <p>Cofton Village Hall</p>
+          <p>1 Village Hall Way, Cofton Hackett<br>Worcestershire B45 8PD</p>
+          <p class="location-label">Birmingham, United Kingdom</p>
+        </article>
+
+        <article class="event-card">
+          <div class="card-icon">♕</div>
+          <p class="card-kicker">Then</p>
+          <h3>The Reception</h3>
+          <p class="event-time">3:00 PM onwards</p>
+          <div class="fine-line"></div>
+          <p>Cofton Village Hall</p>
+          <p>1 Village Hall Way, Cofton Hackett<br>Worcestershire B45 8PD</p>
+          <p class="location-label">Dinner · Music · Dancing · Celebration</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="dresstheme" class="dress-section full-bleed reveal">
+      <div class="section narrow">
+        <p class="eyebrow">Celebrate in style</p>
+        <h2 class="section-title">Elegant & Royal</h2>
+        <div class="ornament"><span>✦</span></div>
+        <p class="section-intro">Dress beautifully, feel wonderful, and join us in creating a warm, refined celebration.</p>
+        <div class="palette" aria-label="Recommended wedding colours">
+          <div class="swatch"><span style="--swatch:#D4AF37"></span><small>Gold</small></div>
+          <div class="swatch"><span style="--swatch:#174A8B"></span><small>Royal Blue</small></div>
+          <div class="swatch"><span style="--swatch:#0C6845"></span><small>Emerald</small></div>
+          <div class="swatch"><span style="--swatch:#6F1D2B"></span><small>Burgundy</small></div>
+          <div class="swatch"><span style="--swatch:#E8D3AF"></span><small>Champagne</small></div>
+        </div>
+        <p class="dress-note">Kindly avoid <strong>white, ivory and cream</strong>, which are reserved for the bride.</p>
+      </div>
+    </section>
+
+    <section id="gallery" class="section gallery-section reveal">
+      <p class="eyebrow">A little glimpse of us</p>
+      <h2 class="section-title">Our Story in Pictures</h2>
+      <div class="ornament"><span>♥</span></div>
+      <p class="section-intro">Tap any photo to view it beautifully in full screen.</p>
+
+      <div class="gallery-grid" id="galleryGrid">
+        <button class="gallery-item tall" data-src="images/bride1.jpg"><img src="images/bride1.jpg" alt="Adeiye and David wedding portrait" loading="lazy"><span>View photo</span></button>
+        <button class="gallery-item" data-src="images/bride2.jpg"><img src="images/bride2.jpg" alt="Adeiye and David together" loading="lazy"><span>View photo</span></button>
+        <button class="gallery-item" data-src="images/bride3.jpg"><img src="images/bride3.jpg" alt="Wedding couple portrait" loading="lazy"><span>View photo</span></button>
+        <button class="gallery-item wide" data-src="images/bride4.jpg"><img src="images/bride4.jpg" alt="A special moment together" loading="lazy"><span>View photo</span></button>
+        <button class="gallery-item" data-src="images/bride5.jpg"><img src="images/bride5.jpg" alt="Bride and groom portrait" loading="lazy"><span>View photo</span></button>
+        <button class="gallery-item tall" data-src="images/bride6.jpg"><img src="images/bride6.jpg" alt="Wedding memory" loading="lazy"><span>View photo</span></button>
+        <button class="gallery-item" data-src="images/bride7.jpg"><img src="images/bride7.jpg" alt="Couple photo" loading="lazy"><span>View photo</span></button>
+        <button class="gallery-item" data-src="images/bride8.jpg"><img src="images/bride8.jpg" alt="Bride and groom memory" loading="lazy"><span>View photo</span></button>
+        <button class="gallery-item wide" data-src="images/bride9.jpg"><img src="images/bride9.jpg" alt="Beautiful couple portrait" loading="lazy"><span>View photo</span></button>
+        <button class="gallery-item" data-src="images/bride10.jpg"><img src="images/bride10.jpg" alt="Adeiye and David portrait" loading="lazy"><span>View photo</span></button>
+        <button class="gallery-item" data-src="images/bride11.jpg"><img src="images/bride11.jpg" alt="Couple celebrating their love" loading="lazy"><span>View photo</span></button>
+        <button class="gallery-item tall" data-src="images/bride12.jpg"><img src="images/bride12.jpg" alt="Wedding couple" loading="lazy"><span>View photo</span></button>
+      </div>
+    </section>
+
+    <div id="imageModal" class="modal" role="dialog" aria-modal="true" aria-label="Wedding photo viewer" aria-hidden="true">
+      <button class="modal-close" id="modalClose" aria-label="Close photo">×</button>
+      <button class="modal-nav modal-prev" id="modalPrev" aria-label="Previous photo">‹</button>
+      <img id="modalImg" src="" alt="Enlarged wedding photograph">
+      <button class="modal-nav modal-next" id="modalNext" aria-label="Next photo">›</button>
+    </div>
+
+    <section id="rsvp" class="rsvp-section full-bleed reveal">
+      <div class="section rsvp-layout">
+        <div class="rsvp-copy">
+          <p class="eyebrow">Your presence means so much</p>
+          <h2 class="section-title">Kindly RSVP</h2>
+          <div class="ornament left"><span>♥</span></div>
+          <p>Please respond by <strong>10 August 2026</strong>. Once you submit your details, your personalised wedding invitation card will be created instantly.</p>
+          <div class="rsvp-feature"><span>01</span><p>Enter your guest details</p></div>
+          <div class="rsvp-feature"><span>02</span><p>Generate your personal invitation card</p></div>
+          <div class="rsvp-feature"><span>03</span><p>Send your RSVP directly to the groom on WhatsApp</p></div>
+        </div>
+
+        <div class="rsvp-container">
+          <form id="rsvpForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fullName">Full name *</label>
+                <input type="text" id="fullName" autocomplete="name" required placeholder="e.g. Jane Doe">
+              </div>
+              <div class="form-group">
+                <label for="phone">WhatsApp / phone *</label>
+                <input type="tel" id="phone" autocomplete="tel" required placeholder="e.g. +44 7123 456789">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email address</label>
+              <input type="email" id="email" autocomplete="email" placeholder="e.g. jane@example.com">
+            </div>
+
+            <fieldset class="form-group">
+              <legend>Will you be attending? *</legend>
+              <div class="radio-group">
+                <label class="radio-card"><input type="radio" name="attendance" value="accept" checked><span><b>Joyfully accepts</b><small>I'll be there to celebrate</small></span></label>
+                <label class="radio-card"><input type="radio" name="attendance" value="decline"><span><b>Regretfully declines</b><small>Sending love from afar</small></span></label>
+              </div>
+            </fieldset>
+
+            <div class="form-row attendance-only">
+              <div class="form-group">
+                <label for="guests">Number attending</label>
+                <select id="guests">
+                  <option value="1">1 guest</option>
+                  <option value="2">2 guests</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="guestName">Second guest name</label>
+                <input type="text" id="guestName" placeholder="Optional">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message / dietary notes / song request</label>
+              <textarea id="message" rows="4" placeholder="Share anything you'd like Adeiye & David to know..."></textarea>
+            </div>
+
+            <label class="consent"><input type="checkbox" id="consent" required><span>I confirm that the information above is correct and may be shared with the wedding hosts for RSVP purposes.</span></label>
+            <p class="form-error" id="formError" role="alert"></p>
+            <button type="submit" class="btn btn-gold submit-btn">Create My Invitation</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section id="invitationResult" class="invitation-result section" hidden>
+      <p class="eyebrow">Made especially for you</p>
+      <h2 class="section-title">Your Personal Invitation</h2>
+      <div class="ornament"><span>✦</span></div>
+      <div class="invitation-stage">
+        <canvas id="invitationCanvas" width="1200" height="1600" aria-label="Personal wedding invitation card"></canvas>
+      </div>
+      <div class="result-actions">
+        <button class="btn btn-gold" id="downloadCard">Download Invitation Card</button>
+        <button class="btn btn-whatsapp" id="sendWhatsApp">Send RSVP to WhatsApp</button>
+        <button class="btn btn-soft" id="editRsvp">Edit My Details</button>
+      </div>
+      <p class="result-note">For privacy and browser security, the website opens WhatsApp with your RSVP message. You can attach the downloaded invitation card in WhatsApp before sending.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="script-logo">Adeiye & David</div>
+    <p>19 · 09 · 2026</p>
+    <p class="footer-note">Made with love for a day we will always remember.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
